@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RC Construções - Canalizadores 24/7</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="image_sem_escrita_resized-removebg-preview.png"> 
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+           <div class="logo-container">
+    <img src="image_preta_com_escrita-removebg-preview_resized.png" alt="Construções e Instalações Técnicas" class="logo-image">
+    </div>
+            
+            <div class="phone-number">
+                <i class="fas fa-phone"></i>
+                <span>+351 123 456 789</span>
+            </div>
+            
+            <div class="language-selector">
+                <select id="languageSelector">
+                    <option value="pt">Português</option>
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="fr">Français</option>
+                    <option value="it">Italiano</option>
+                    <option value="de">Deutsch</option>
+                </select>
+            </div>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" data-i18n="nav.home">Início</a></li>
+                <li><a href="#services" data-i18n="nav.services">Serviços</a></li>
+                <li><a href="#about" data-i18n="nav.about">Sobre Nós</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate" data-i18n="hero.title">Soluções Premium em Canalização</h1>
+                <p class="animate" data-i18n="hero.subtitle">Serviços especializados em encanamento para residências e empresas em toda a Lisboa.</p>
+                <div>
+                    <a href="#contact" class="btn animate" data-i18n="hero.cta">Solicitar Orçamento</a>
+                    <a href="tel:+351123456789" class="btn emergency-btn animate"><i class="fas fa-phone"></i> <span data-i18n="hero.emergency">Emergência 24h</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Banner -->
+    <section class="emergency-banner">
+        <div class="container">
+            <div>
+                <h3 data-i18n="emergency.title">Problemas com Água?</h3>
+                <p data-i18n="emergency.subtitle">Serviço de emergência disponível 24 horas em toda Lisboa e Margem Sul.</p>
+            </div>
+            <a href="tel:+351123456789" class="btn emergency-btn"><i class="fas fa-phone"></i> <span data-i18n="emergency.cta">Ligue Agora</span></a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="services.title">Nossos Serviços</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3 data-i18n="services.1.title">Reparo de Vazamentos</h3>
+                    <p data-i18n="services.1.description">Soluções rápidas e eficientes para qualquer tipo de vazamento, desde pequenos gotejamentos até grandes rupturas em tubulações.</p>
+                </div>
+                <div class="service-card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-toilet"></i>
+                    </div>
+                    <h3 data-i18n="services.2.title">Desentupimentos</h3>
+                    <p data-i18n="services.2.description">Técnicas avançadas para desobstrução de canos, esgotos, ralos e colunas de edifícios, sem danificar suas instalações.</p>
+                </div>
+                <div class="service-card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3 data-i18n="services.3.title">Instalações Hidráulicas</h3>
+                    <p data-i18n="services.3.description">Projetos e execução de sistemas hidráulicos completos para novas construções ou reformas, com materiais de alta qualidade.</p>
+                </div>
+                <div class="service-card animate">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 data-i18n="services.4.title">Inspeção com Câmera</h3>
+                    <p data-i18n="services.4.description">Diagnóstico preciso de problemas em tubulações através de câmera especializada, identificando obstruções, vazamentos ou danos estruturais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="about.title">Sobre Nós</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text animate">
+                    <p data-i18n="about.p1">A RC Encanações é uma empresa de canalização premium que atua em toda a Europa, oferecendo soluções técnicas de alta qualidade para problemas hidráulicos residenciais e comerciais.</p>
+                    <p data-i18n="about.p2">Nossa equipe é composta por profissionais altamente qualificados, com certificações internacionais e anos de experiência no mercado. Utilizamos apenas equipamentos de última geração e materiais premium em todos os nossos serviços.</p>
+                    <p data-i18n="about.p3">Com sede em Lisboa, atendemos clientes em toda a Margem Sul, proporcionando a mesma excelência em serviço independentemente da localização.</p>
+                </div>
+                <div class="about-image animate">
+                    <img src="image_detalhada.jpg" alt="Equipe RC">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="testimonials.title">Depoimentos</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card animate">
+                    <div class="testimonial-content">
+                        <p data-i18n="testimonials.1.text">"À 1 da manhã, um cano rebentou na minha cozinha em Alvalade. Em 40 minutos, a equipe chegou, resolveu o problema e ainda explicou como evitar futuras fugas. Profissionais incríveis!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Miguel R.</h4>
+                            <p data-i18n="testimonials.1.location">Amadora</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate">
+                    <div class="testimonial-content">
+                        <p data-i18n="testimonials.2.text">"Chamei para uma emergência às 3h da manhã e em 40 minutos estavam aqui resolvendo. Salvou meu apartamento de um grande alagamento."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Roberto W.</h4>
+                            <p data-i18n="testimonials.2.location">Sétúbal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate">
+                    <div class="testimonial-content">
+                        <p data-i18n="testimonials.3.text">"Fizeram a instalação hidráulica completa do meu restaurante. Trabalho limpo, organizado e concluído antes do prazo. Recomendo!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        
+                        <div class="author-info">
+                            <h4>Eric L.</h4>
+                            <p data-i18n="testimonials.3.location">Colares</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="contact.title">Contato</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info animate">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-i18n="contact.address.title">Endereço</h4>
+                            <p data-i18n="contact.address.text">Av. da República, 123<br>1050-187 Lisboa, Portugal</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-i18n="contact.phone.title">Telefone</h4>
+                            <p data-i18n="contact.phone.text">+351 123 456 789 (geral)<br>+351 987 654 321 (emergência)</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-i18n="contact.email.title">E-mail</h4>
+                            <p data-i18n="contact.email.text">lorem@ipsumrc.pt<br>emergency@loremrc.pt</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-i18n="contact.hours.title">Horário</h4>
+                            <p data-i18n="contact.hours.text">Seg-Sex: 8h-20h<br>Sáb: 9h-14h<br>Emergências: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form animate">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Seu nome" required data-i18n-placeholder="form.name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Seu e-mail" required data-i18n-placeholder="form.email">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Seu telefone" required data-i18n-placeholder="form.phone">
+                        </div>
+                        <div class="form-group">
+                            <select id="service" required data-i18n-placeholder="form.service">
+                                <option value="" data-i18n="form.service.default">Serviço desejado</option>
+                                <option value="vazamento" data-i18n="form.service.1">Reparo de Vazamento</option>
+                                <option value="desentupimento" data-i18n="form.service.2">Desentupimento</option>
+                                <option value="instalacao" data-i18n="form.service.3">Instalação Hidráulica</option>
+                                <option value="inspecao" data-i18n="form.service.4">Inspeção com Câmera</option>
+                                <option value="outro" data-i18n="form.service.5">Outro Serviço</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Descreva seu problema ou solicitação" data-i18n-placeholder="form.message"></textarea>
+                        </div>
+                        <button type="submit" class="btn" data-i18n="form.submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-container">
+    <img src="image_preta_com_escrita-removebg-preview_resized.png" alt="Construções e Instalações Técnicas" class="footer-logo-image">
+    <p> Instalações de qualidade para toda Lisboa e Margem Sul.</p>
+</div>
+                
+                </div>
+                <div class="footer-links">
+                    <h3 data-i18n="footer.links.title">Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home" data-i18n="nav.home">Início</a></li>
+                        <li><a href="#services" data-i18n="nav.services">Serviços</a></li>
+                        <li><a href="#about" data-i18n="nav.about">Sobre Nós</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3 data-i18n="footer.services.title">Serviços</h3>
+                    <ul>
+                        <li><a href="#" data-i18n="services.1.title">Reparo de Vazamentos</a></li>
+                        <li><a href="#" data-i18n="services.2.title">Desentupimentos</a></li>
+                        <li><a href="#" data-i18n="services.3.title">Instalações Hidráulicas</a></li>
+                        <li><a href="#" data-i18n="services.4.title">Inspeção com Câmera</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3 data-i18n="footer.social.title">Redes Sociais</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> RC Instalações e Construções. <span data-i18n="footer.copyright">Todos os direitos reservados.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
